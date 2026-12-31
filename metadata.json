@@ -1,0 +1,6 @@
+{
+  "name": "The Velvet Flame by ain",
+  "description": "Handcrafted scented candles made in Pakistan — browse the collection, explore each candle's story, and send your order on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

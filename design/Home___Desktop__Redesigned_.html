@@ -1,0 +1,925 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Velvet Flame by ain — Handcrafted Scented Candles</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6462eca96b410a9b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'plum': '#A83F70',
+        'rose': '#F47F8B',
+        'lilac': '#BB96B5',
+        'blush': '#FDDFDB',
+        'gold': '#975E26',
+        'flame': '#F9A245',
+        'ink': '#1D130B',
+        'cream': '#FFF8F5',
+        'dusk': '#26121D',
+        'primary': '#A83F70',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#FFECF1',
+        'on-primary-soft': '#3E0022',
+        'secondary': '#975E26',
+        'on-secondary': '#FFFFFF',
+        'surface': '#FFF8F5',
+        'on-surface': '#1D130B',
+        'surface-blush': '#FDDFDB',
+        'on-surface-blush': '#1D130B',
+        'surface-dusk': '#26121D',
+        'on-surface-dusk': '#FFF8F5',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#1D130B',
+        'outline': '#8E6C8A',
+        'outline-soft': '#E2BBDB',
+        'muted-ink': '#52443A',
+        'muted-dusk': '#DAC0C7',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'script': ['"Pinyon Script"', 'sans-serif'],
+        'body': ['"Mulish"', 'sans-serif'],
+        'label': ['"Mulish"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['42px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'script-lg': ['56px', { lineHeight: '62px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-md': ['42px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'glow-ignite': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'glow-ignite': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'glow-ignite': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=Mulish:wght@400;500;600;700&amp;family=Pinyon+Script&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes flameFlicker {
+      0%, 100% { transform: scaleY(1) scaleX(1) translateY(0); opacity: 0.95; }
+      35% { transform: scaleY(1.08) scaleX(0.94) translateY(-1px); opacity: 1; }
+      70% { transform: scaleY(0.94) scaleX(1.04) translateY(0.5px); opacity: 0.88; }
+    }
+    .tiny-flame {
+      animation: flameFlicker 1.9s ease-in-out infinite;
+      transform-origin: bottom center;
+    }
+    .tiny-flame-delay {
+      animation: flameFlicker 2.3s ease-in-out 0.6s infinite;
+      transform-origin: bottom center;
+    }
+    .hero-candle-glow {
+      background: radial-gradient(circle at 50% 42%, rgba(249, 162, 69, 0.42) 0%, rgba(244, 127, 139, 0.16) 42%, rgba(38, 18, 29, 0) 72%);
+    }
+    dialog::backdrop {
+      background: rgba(38, 18, 29, 0.72);
+      backdrop-filter: blur(6px);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-plum selection:text-on-primary">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Dusk Header & Hero -->
+    <header class="bg-surface-dusk text-on-surface-dusk relative overflow-hidden">
+      <!-- Subtle top navigation -->
+      <nav aria-label="Primary navigation" class="max-w-7xl mx-auto px-gutter-xl py-gutter-lg flex items-center justify-between gap-gutter-lg border-b border-rose/15">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-flame text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">local_fire_department</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-muted-dusk">Handcrafted in Pakistan</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-xl">
+          <a href="#origin" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-dusk/85 hover:text-rose transition-colors duration-state-change">Our Story</a>
+          <a href="#collection" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-dusk/85 hover:text-rose transition-colors duration-state-change">Collection</a>
+          <a href="#promise" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-dusk/85 hover:text-rose transition-colors duration-state-change">Promise</a>
+          <a href="#order-footer" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-dusk/85 hover:text-rose transition-colors duration-state-change">Order</a>
+        </div>
+      </nav>
+
+      <!-- Hero Editorial Split -->
+      <div class="max-w-7xl mx-auto px-gutter-xl py-section-sm grid grid-cols-12 items-center gap-gutter-xl">
+        <div class="col-span-5 flex flex-col items-start gap-gutter-lg">
+          <!-- Round Logo beside Brand Name -->
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrALN2K2jJWTLswrOUBU-cA9EOQGfPoQORmiSXCyauqh5uI_azdNSRXedU_Ef5hYfa0ck4mCXwcZu9iUy7fhLB60vlD14RhtNdSGIXysQM4LfEPPn5YSSyvBVCiRwvZ3q34lrn3RLxVitR1D5cyj8XPONtkSR_JjJt0YwL8vNHiIkpdeZpYrznEI7wEsEfRnoO3IdZ7qLsQbbg2w0TXn0BC2YFLREG-BoHTpnBaXKMU" alt="The Velvet Flame by ain logo" class="w-20 h-20 rounded-full object-cover ring-2 ring-rose/40 shrink-0" data-stitch-original-src="7c5b377408df3e57===../../images/logo.png">
+            <div>
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface-dusk text-balance">
+                The Velvet Flame
+              </h1>
+              <p data-design-text-token="script-md" class="font-script text-script-md text-rose -mt-1">by ain</p>
+            </div>
+          </div>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-dusk max-w-prose text-pretty">
+            Handcrafted scented candles, made to glow in your home.
+          </p>
+
+          <a href="#collection" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-plum px-gutter-xl py-gutter-md text-on-primary shadow-md hover:bg-plum/90 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop the candles</span>
+          </a>
+        </div>
+
+        <!-- Full-width / Stage Hero Photo of 4 Lit Candles -->
+        <div class="col-span-7 relative">
+          <div class="relative rounded-xl overflow-hidden border border-rose/20 shadow-2xl bg-surface-dusk">
+            <img id="hero-candles-img" src="https://lh3.googleusercontent.com/aida/ALJJyrACDp5-3YxGjvAJBBI2Coz2UsCCcvvKFiPt3n2bb0yILf1U6GgLE3MyQklN4oziXagQCZg0rYyIggDVHUcqS5k9mEPC1s0kKzGBAqglEKlhQyu8yGG9-sg7GcsH_MxvAh-7NpmwvxcJM1eU94Z1ZMJcNacjBJoC4oRP_RqwBx2wBGXEJtYaMu7MreyTT1YNU73HtbUBYaFIOlmsAbl_gCAGpMnKNXuKbltFTQGQFpPGTV-c6J8fOw" alt="Four handcrafted lit candles glowing warmly" class="w-full aspect-[16/10] object-cover brightness-50 saturate-75 transition duration-glow-ignite ease-glow-ignite" data-stitch-original-src="76ebfbce268f9ce7===../../images/hero-candles.jpg">
+            <!-- Warm Flame Glow Overlay (revealed when lit) -->
+            <div id="hero-glow-overlay" class="pointer-events-none absolute inset-0 hero-candle-glow opacity-0 transition-opacity duration-glow-ignite ease-glow-ignite"></div>
+
+            <!-- Centered Frosted-Glass Pill Button -->
+            <div class="absolute inset-0 flex items-end justify-center p-gutter-lg">
+              <button type="button" id="hero-light-btn" onclick="toggleHeroCandle()" class="inline-flex items-center gap-gutter-sm rounded-full bg-surface-dusk/65 backdrop-blur-md border border-rose/50 px-gutter-xl py-gutter-sm text-on-surface-dusk shadow-lg hover:bg-surface-dusk/80 transition duration-state-change">
+                <span id="hero-light-icon" class="material-symbols-outlined text-lg text-flame" style="font-variation-settings: &#39;FILL&#39; 1;">local_fire_department</span>
+                <span id="hero-light-label" data-design-text-token="label-lg" class="font-label text-label-lg">Light the candle</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Origin Section on Cream -->
+      <section id="origin" class="bg-surface text-on-surface py-section-sm">
+        <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 items-center gap-gutter-xl">
+          <div class="col-span-5">
+            <div class="relative p-gutter-sm rounded-xl border border-outline-soft bg-surface-card shadow-sm">
+              <div class="overflow-hidden rounded-lg bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-BHzpMrGWPB0aPnW1DW69kXAo627zMm0n4wcFsTYeIA33B6-eEAZzyndHR6ukTAE7tkhW5IdcMFl7DZzGPlE6_zq8B0UyKVArdmrtH6OGYunoUkHfqevvhdo5BTnv8K8lI6yAhrR-04TtFMONV0oOkSBIEi_pbn-y1tw1NOJN0_cnR7uQlZE9ldGr9H-OQo_ucKhiqHlh_CPwqYHm8-NrGFXMZye4NrL1lREDlMBmFiTTf7s" alt="Ain holding a lavender bloom handcrafted candle" class="w-full aspect-[4/5] object-cover" data-stitch-original-src="2babde476da9dffb===../../images/origin-ain.jpg">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-7 flex flex-col items-start gap-gutter-md pl-gutter-lg">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-plum">Our Origin</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">
+              It began with a <span data-design-text-token="script-md" class="font-script text-script-md text-plum font-normal">love of making</span>
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-ink max-w-prose text-pretty">
+              Ain was always drawn to arts and handicrafts—quiet afternoons spent shaping, blending, and creating things by hand. Among every craft she explored, scented candles became her favourite: a gentle way to turn ordinary evenings into warm, memorable moments.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Collection Section on Blush -->
+      <section id="collection" class="bg-surface-blush text-on-surface-blush py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-xl">
+          <div class="mb-section-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-plum">The Collection</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface-blush mt-gutter-xs">
+              Choose your <span data-design-text-token="script-md" class="font-script text-script-md text-plum font-normal">glow</span>
+            </h2>
+          </div>
+
+          <!-- 4-column Product Grid -->
+          <div id="product-grid" class="grid grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Populated cleanly via JS from PRODUCTS array -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Promise & Review Section on Cream -->
+      <section id="promise" class="bg-surface text-on-surface py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-start">
+          <div class="col-span-6 flex flex-col gap-gutter-lg">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-plum">Our Promise</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-gutter-xs text-balance">
+                Crafted to stay <span data-design-text-token="script-md" class="font-script text-script-md text-plum font-normal">with you</span>
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 gap-gutter-md">
+              <div class="rounded-lg bg-surface-card border border-outline-soft p-gutter-lg flex items-start gap-gutter-md">
+                <div class="w-11 h-11 rounded-full bg-primary-soft flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-plum text-xl" style="font-variation-settings: &#39;FILL&#39; 1;">local_fire_department</span>
+                </div>
+                <div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Long lasting</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-muted-ink mt-gutter-xs text-pretty">
+                    Slow, steady-burning wax blends poured so each candle glows through unhurried evenings.
+                  </p>
+                </div>
+              </div>
+
+              <div class="rounded-lg bg-surface-card border border-outline-soft p-gutter-lg flex items-start gap-gutter-md">
+                <div class="w-11 h-11 rounded-full bg-primary-soft flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-plum text-xl" style="font-variation-settings: &#39;FILL&#39; 1;">spa</span>
+                </div>
+                <div>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Beautifully scented</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-muted-ink mt-gutter-xs text-pretty">
+                    Balanced floral, woody, and sweet notes that softly fill your room without overpowering it.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Empty Review State (No invented reviews) -->
+          <div class="col-span-6">
+            <article id="review-card" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-card p-gutter-xl text-on-surface-card shadow-sm border border-outline-soft flex flex-col items-start gap-gutter-md">
+              <div class="w-11 h-11 rounded-full bg-surface-blush flex items-center justify-center">
+                <span class="material-symbols-outlined text-plum text-xl">edit_note</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface-card">
+                Your words could be first
+              </h3>
+              <p id="review-empty-copy" data-design-text-token="body-md" class="font-body text-body-md text-muted-ink text-pretty">
+                No reviews yet. Lit one of our candles in your space? Tell us how it made your room feel.
+              </p>
+
+              <!-- Container for user-submitted session reviews only -->
+              <div id="submitted-reviews-list" class="w-full flex flex-col gap-gutter-sm" hidden></div>
+
+              <button type="button" onclick="openReviewModal()" class="inline-flex items-center gap-gutter-sm rounded-full bg-plum px-gutter-lg py-gutter-sm text-on-primary hover:bg-plum/90 transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-base">rate_review</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Share a review</span>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Dusk Footer -->
+    <footer id="order-footer" class="bg-surface-dusk text-on-surface-dusk py-section-lg border-t border-rose/15">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-5 flex flex-col items-start gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-flame text-2xl" style="font-variation-settings: &#39;FILL&#39; 1;">local_fire_department</span>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface-dusk">
+              Until the next <span data-design-text-token="script-md" class="font-script text-script-md text-rose font-normal">little light</span>
+            </p>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted-dusk max-w-prose">
+            The Velvet Flame by ain — handcrafted scented candles made in Pakistan.
+          </p>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-dusk">Order &amp; Payment</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted-dusk">
+            WhatsApp: <span class="text-on-surface-dusk font-semibold tabular-nums">0328 5025047</span>
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted-dusk">
+            Accepted: JazzCash and Easypaisa
+          </p>
+        </div>
+
+        <div class="col-span-4 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-dusk">Candle Care &amp; Returns</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-dusk text-pretty">
+            Trim the wick to 5mm before each lighting, place on a heat-safe tray away from drafts, and never leave a burning candle unattended.
+          </p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-rose text-pretty">
+            Returns accepted for damaged items reported within 48 hours of delivery.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Floating Bag Pill Button -->
+  <button type="button" id="floating-bag-btn" onclick="openBagModal()" class="fixed bottom-gutter-lg right-gutter-lg z-40 inline-flex items-center gap-gutter-sm rounded-full bg-surface-dusk/90 backdrop-blur-md border border-rose/50 px-gutter-lg py-gutter-md text-on-surface-dusk shadow-xl hover:bg-plum transition duration-state-change">
+    <span class="material-symbols-outlined text-lg text-flame">shopping_bag</span>
+    <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">Your bag (<span id="floating-bag-count">0</span>)</span>
+  </button>
+
+  <!-- Candle Story Pop-up Modal with Tiny Lit Candles Around the Box -->
+  <dialog id="story-dialog" class="bg-transparent p-gutter-lg max-w-2xl w-full overflow-visible rounded-xl">
+    <div class="relative bg-surface text-on-surface rounded-xl border border-outline-soft shadow-2xl p-gutter-xl">
+      <!-- Tiny Lit Candles Around the Box -->
+      <div aria-hidden="true" class="pointer-events-none absolute -top-5 left-6 flex flex-col items-center">
+        <div class="w-3 h-4 rounded-full bg-flame blur-[1px] tiny-flame shadow-lg"></div>
+        <div class="w-2.5 h-5 rounded-t-sm bg-surface-blush border border-outline-soft"></div>
+      </div>
+      <div aria-hidden="true" class="pointer-events-none absolute -top-5 right-14 flex flex-col items-center">
+        <div class="w-3 h-4 rounded-full bg-flame blur-[1px] tiny-flame-delay shadow-lg"></div>
+        <div class="w-2.5 h-5 rounded-t-sm bg-surface-blush border border-outline-soft"></div>
+      </div>
+      <div aria-hidden="true" class="pointer-events-none absolute -bottom-4 left-12 flex flex-col items-center">
+        <div class="w-2.5 h-3.5 rounded-full bg-flame blur-[1px] tiny-flame-delay"></div>
+        <div class="w-2 h-4 rounded-t-sm bg-surface-blush border border-outline-soft"></div>
+      </div>
+      <div aria-hidden="true" class="pointer-events-none absolute -bottom-4 right-10 flex flex-col items-center">
+        <div class="w-2.5 h-3.5 rounded-full bg-flame blur-[1px] tiny-flame"></div>
+        <div class="w-2 h-4 rounded-t-sm bg-surface-blush border border-outline-soft"></div>
+      </div>
+
+      <button type="button" onclick="closeStoryModal()" aria-label="Close story" class="absolute top-gutter-md right-gutter-md w-9 h-9 rounded-full bg-surface-blush text-on-surface-blush flex items-center justify-center hover:bg-outline-soft/50 transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-lg">close</span>
+      </button>
+
+      <div class="grid grid-cols-12 gap-gutter-lg items-center">
+        <div class="col-span-5">
+          <div class="overflow-hidden rounded-lg bg-surface-blush border border-outline-soft">
+            <img id="story-img" src="https://lh3.googleusercontent.com/aida/ALJJyrAu1csNEpfP06inCiEgly1ZIxunq9oeIqmExP5FhIvMTm2_XY0LF16yXpqHP8vy4NwGhZRSulwEhCtPpv4rO9vzhdjDoDq_epmeD3tPFAhC8MFda-HzvMbZiNgaZhirqxFOUwK04pU33xaaxSC2bOpCb221z977Qfx-MNNGDcuKV7IbdHrOuIVDjJW-FnTc1Nz5O3xmeflPRpFW6fO6nfitkmyDPezp3SeOjNaPizShLzsJBh3JKWoZ" alt class="w-full aspect-[4/5] object-cover" data-stitch-original-src="12d6e2990b2ab744===../../images/crimson-peony.jpg">
+          </div>
+        </div>
+        <div class="col-span-7 flex flex-col gap-gutter-md">
+          <div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-plum">Candle Story</span>
+            <h3 id="story-name" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mt-gutter-xs"></h3>
+            <p id="story-price" data-design-text-token="label-lg" class="font-label text-label-lg text-gold tabular-nums mt-gutter-xs"></p>
+          </div>
+
+          <p id="story-text" data-design-text-token="body-md" class="font-body text-body-md text-muted-ink text-pretty"></p>
+
+          <dl class="grid grid-cols-3 gap-gutter-sm pt-gutter-sm border-t border-outline-soft">
+            <div>
+              <dt data-design-text-token="label-sm" class="font-label text-label-sm text-muted-ink">Shape</dt>
+              <dd id="story-shape" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface"></dd>
+            </div>
+            <div>
+              <dt data-design-text-token="label-sm" class="font-label text-label-sm text-muted-ink">Colour</dt>
+              <dd id="story-colour" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface"></dd>
+            </div>
+            <div>
+              <dt data-design-text-token="label-sm" class="font-label text-label-sm text-muted-ink">Detail</dt>
+              <dd id="story-detail" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface"></dd>
+            </div>
+          </dl>
+
+          <div class="pt-gutter-xs">
+            <button type="button" id="story-add-btn" class="w-full rounded-full bg-plum px-gutter-lg py-gutter-sm text-on-primary hover:bg-plum/90 transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Add to bag</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Bag & WhatsApp Order Slip Modal -->
+  <dialog id="bag-dialog" class="bg-transparent p-gutter-md max-w-xl w-full rounded-xl">
+    <div class="relative bg-surface text-on-surface rounded-xl border border-outline-soft shadow-2xl p-gutter-xl max-h-[88vh] overflow-y-auto">
+      <button type="button" onclick="closeBagModal()" aria-label="Close bag" class="absolute top-gutter-md right-gutter-md w-9 h-9 rounded-full bg-surface-blush text-on-surface-blush flex items-center justify-center hover:bg-outline-soft/50 transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-lg">close</span>
+      </button>
+
+      <!-- Step 1: Bag & Customer Details -->
+      <div id="bag-step-form" class="flex flex-col gap-gutter-md">
+        <div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-plum">Your Selection</span>
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Your candle bag</h3>
+        </div>
+
+        <div id="bag-items-container" class="flex flex-col gap-gutter-sm"></div>
+
+        <div id="bag-empty-state" class="rounded-lg bg-surface-blush p-gutter-lg text-center">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted-ink">
+            Your bag is waiting for a warm light. Choose a candle from the collection to begin.
+          </p>
+        </div>
+
+        <div id="bag-checkout-fields" class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-soft" hidden>
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Total</span>
+            <span id="bag-total" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-gold tabular-nums">Rs 0</span>
+          </div>
+
+          <div class="grid grid-cols-1 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Your name</span>
+              <input id="order-name" type="text" placeholder="Ayesha Khan" class="rounded-md border border-outline-soft bg-surface-card px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-plum focus:ring-plum">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Delivery address</span>
+              <textarea id="order-address" rows="2" placeholder="House, street, city in Pakistan" class="rounded-md border border-outline-soft bg-surface-card px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-plum focus:ring-plum"></textarea>
+            </label>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Payment method</span>
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <label class="flex items-center gap-gutter-sm rounded-md border border-outline-soft bg-surface-card px-gutter-md py-gutter-sm cursor-pointer">
+                  <input type="radio" name="payment-method" value="JazzCash" checked class="text-plum focus:ring-plum">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">JazzCash</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm rounded-md border border-outline-soft bg-surface-card px-gutter-md py-gutter-sm cursor-pointer">
+                  <input type="radio" name="payment-method" value="Easypaisa" class="text-plum focus:ring-plum">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Easypaisa</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" onclick="generateOrderSlip()" class="w-full rounded-full bg-plum px-gutter-lg py-gutter-md text-on-primary hover:bg-plum/90 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Send order on WhatsApp</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 2: Shareable Order Slip with Candle Photos -->
+      <div id="bag-step-slip" class="flex flex-col gap-gutter-md" hidden>
+        <div class="text-center border-b border-outline-soft pb-gutter-md">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-plum">Order Slip</span>
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">The Velvet Flame by ain</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-ink">Share this slip on WhatsApp (0328 5025047)</p>
+        </div>
+
+        <div id="slip-items-list" class="flex flex-col gap-gutter-sm"></div>
+
+        <div class="rounded-lg bg-surface-blush p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-blush">Total</span>
+            <span id="slip-total" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-gold tabular-nums"></span>
+          </div>
+          <p id="slip-customer" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-blush"></p>
+          <p id="slip-payment" data-design-text-token="body-sm" class="font-body text-body-sm text-muted-ink"></p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="backToBag()" class="rounded-full bg-primary-soft border border-outline-soft px-gutter-md py-gutter-sm text-on-primary-soft">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Edit bag</span>
+          </button>
+          <a id="whatsapp-share-link" href="https://wa.me/923285025047" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-full bg-plum px-gutter-md py-gutter-sm text-on-primary text-center">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Open WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Share a Review Modal -->
+  <dialog id="review-dialog" class="bg-transparent p-gutter-md max-w-md w-full rounded-xl">
+    <div class="relative bg-surface text-on-surface rounded-xl border border-outline-soft shadow-2xl p-gutter-xl flex flex-col gap-gutter-md">
+      <button type="button" onclick="closeReviewModal()" aria-label="Close review form" class="absolute top-gutter-md right-gutter-md w-9 h-9 rounded-full bg-surface-blush text-on-surface-blush flex items-center justify-center">
+        <span class="material-symbols-outlined text-lg">close</span>
+      </button>
+      <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Share your words</h3>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-ink">Tell us which candle you lit and how it made your room feel.</p>
+      <input id="review-author" type="text" placeholder="Your name" class="rounded-md border border-outline-soft bg-surface-card px-gutter-md py-gutter-sm text-body-md text-on-surface">
+      <textarea id="review-text" rows="3" placeholder="Your note..." class="rounded-md border border-outline-soft bg-surface-card px-gutter-md py-gutter-sm text-body-md text-on-surface"></textarea>
+      <button type="button" onclick="submitReview()" class="w-full rounded-full bg-plum px-gutter-lg py-gutter-sm text-on-primary">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Post note</span>
+      </button>
+    </div>
+  </dialog>
+
+  <script data-stitch-original-script="12d6e2990b2ab744===../../images/crimson-peony.jpg|||41c721dd2d59e874===../../images/blush-peony.jpg|||32d946f1fa88ed44===../../images/lavender-dusk.jpg|||3ee0b9501e3d3555===../../images/winter-sky-bear.jpg|||7c888226853dc431===../../images/rosy-cuddle-bear.jpg|||79fd3ea6508dc928===../../images/snowfall-cottage.jpg|||14cbfb9d358b9917===../../images/twin-flame-arch.jpg|||82607b147c0f2949===../../images/lilac-cloud-cube.jpg|||1ee4ea065c70e185===../../images/plum-teddy.jpg|||ae5e33cbda7fc323===../../images/twilight-pillar.jpg|||c77e25da4e2dfec2===../../images/ruby-carousel.jpg|||ab7e2df317b31cff===../../images/golden-mint-carousel.jpg">
+    const PRODUCTS = [
+      {
+        id: 'crimson-peony',
+        name: 'Crimson Peony',
+        price: 2000,
+        category: 'floral',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAu1csNEpfP06inCiEgly1ZIxunq9oeIqmExP5FhIvMTm2_XY0LF16yXpqHP8vy4NwGhZRSulwEhCtPpv4rO9vzhdjDoDq_epmeD3tPFAhC8MFda-HzvMbZiNgaZhirqxFOUwK04pU33xaaxSC2bOpCb221z977Qfx-MNNGDcuKV7IbdHrOuIVDjJW-FnTc1Nz5O3xmeflPRpFW6fO6nfitkmyDPezp3SeOjNaPizShLzsJBh3JKWoZ',
+        note: 'Deep wine petals brushed with gold.',
+        story: 'Hand-poured in a full peony bloom, finished with subtle gold-dusted edges for evening tables.',
+        shape: 'Blooming peony',
+        colour: 'Deep crimson & gold',
+        detail: '100% hand-brushed petals'
+      },
+      {
+        id: 'blush-peony',
+        name: 'Blush Peony',
+        price: 2000,
+        category: 'floral',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrB3vQ1tFcyTeH53oNegkaI2D9CQwwskXVnozMvVoYJOBX0hvKiE8NvsOjhqmal0m0Sze3jem4lDmkUyx_QEjXgxTmCwXZx0n8OcfUIzES_GqEhUGNGJ8uqBlAmZq9SbTz1wDnOrcSgiVHGoIJ46EJMYNUH43h2NlKbYLIKz83J3tfPYS6kPaVJKg50I-TFOruNKmV1aRjLIYCNPzEPnVDYDillCmFOCn90FTdiQyKX5qb3eMgs',
+        note: 'Soft morning rosewood & gentle bloom.',
+        story: 'Delicate blush petals that open like a fresh garden peony, bringing quiet softness to bedside corners.',
+        shape: 'Blooming peony',
+        colour: 'Soft blush pink',
+        detail: 'Layered petal mould'
+      },
+      {
+        id: 'lavender-dusk',
+        name: 'Lavender Dusk',
+        price: 2000,
+        category: 'floral',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDrWKAAeKvCDZ1KUvFcgFv-Fa7mKvyHLPi8l3tkqcK-QMG6g9YplYaRV3XitD4xYcmHm6Hyq9AZD5_rq5ZhmBL6JP15hAhOjB0CSVFdx5unKwMHgdiE-ehBMIPAbZnUcG2haY294VAEGmibR3MojO5VtliN8f-efLQjRvh83nHUrM_1R_IsVBHj5s0kSyzzUNSJYfCjNsQzAaDy3P4x9pgclr14uprvFQSBOjUf0fNkLr7qJs1VuS6R',
+        note: 'Calm twilight lavender & warm vanilla.',
+        story: 'Inspired by late afternoon skies, this lilac bloom softens a room with a peaceful floral finish.',
+        shape: 'Blooming peony',
+        colour: 'Muted lilac',
+        detail: 'Frosted tip finish'
+      },
+      {
+        id: 'winter-sky-bear',
+        name: 'Winter Sky Bear',
+        price: 3500,
+        category: 'sculptural',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDUnuSHkNkX0JW20al6XhCROUZS8F6CmxZDyz9XF1rUy74hYPT4CoES6JutA2XV8vw6hqf9RWO_Nn5s01wKoduQCa-aLVgYpBIdMq15xtNSRHjTiQpm9m4IzmkuiQm0TpxsvdpJXTvKZf2CCsRIugxMWvcfLmMGh0hHrynXcVe6K0v_Qf1rg7FdvZ_L86OeypWX-IlzjbnIz-RawtyulG_mwudFGubfk13LLz0IloPTz-Fgio_QdJLheZw',
+        note: 'Powdery sky blue with a cosy sweetness.',
+        story: 'A keepsake bear sculpted in cool winter-sky wax, loved as a thoughtful gift or nursery accent.',
+        shape: 'Seated bear',
+        colour: 'Powder sky blue',
+        detail: 'Hand-finished ears & paws'
+      },
+      {
+        id: 'rosy-cuddle-bear',
+        name: 'Rosy Cuddle Bear',
+        price: 3500,
+        category: 'sculptural',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAY25jWd0_aK9Xl6EM36vhlUshhqi5LAS2_AR6yFlOWjati68dp7cCoIhDUkb_OGGiJGsrl3jUYG1xgDpnbNl7CPJvTFZJZbZ6cDbzqb1CB_rNQIsQGHNkwBXkwnVAeAg8r07oNbqoGA5zMhS-0-g9GlmRvjuL3aP8h37JVNKsBkHFaDjBiQz4M42xnRdXN8fLvkGduumtsJ6EwiM2TNTaCvx6pjHN_Tm-Byn4hW9xIGQDcGX_b9esTAXtZ',
+        note: 'Warm rosebud & comforting amber.',
+        story: 'Poured in soft rosy wax with delicate paw details, crafted to sit sweetly on shelves or gift trays.',
+        shape: 'Seated bear',
+        colour: 'Warm rose blush',
+        detail: 'Two-tone ear tint'
+      },
+      {
+        id: 'snowfall-cottage',
+        name: 'Snowfall Cottage',
+        price: 3000,
+        category: 'sculptural',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrB3pB4qrJkFAW7cLo7uqxna-LqOdCO_dBHvfMQmQuK17LYlOBEZCY-zpZ-yI9_ajUqeMiaTLkM31PRm08-Vg1O7akk_MStqdqoZ4tAX-NKG5t8edLjLJttJcRU0udG6KxGIN658YuhNNv3CdH1VX41eH-ugDZdyUvqUbeVmG1IQtIygGXc4e_uKhlfb2treH_9veneBssKvBJg_qbjW5xPSFEPUgUjxey1vEReII3jW57P57DqOM1XbDpc',
+        note: 'Frosted pine & hearthside spice.',
+        story: 'A textured snowy vessel with a tiny crimson cottage and evergreen pines—made for cosy nights.',
+        shape: 'Textured vessel',
+        colour: 'Snow white & crimson',
+        detail: 'Hand-painted cabin relief'
+      },
+      {
+        id: 'twin-flame-arch',
+        name: 'Twin Flame Arch',
+        price: 2500,
+        category: 'sculptural',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBfKfey9_SZyabARn8vfvXGWUBY-WzkP2AmQe0akEMNMDtMQPxHy2Ah2oSVTk_YlR3ALjdGzwPzqCp98G8pVeR6WBy7P_6RLpt_L9Bf3yxuXYZTzx_ACvspnwcdrlzDIHggUt2IXkkitweGFPdl4nzHLKnmUAe9UqpSbX4WAJ5vJfLX_LWYkc7dtzAWoYuVFgtpHMUmuEOoklUyqB7RkwndRt_7fez9ZqfGeBZgPmCsJxqqwIyMMsA0qA',
+        note: 'Soft sandalwood & clean cotton.',
+        story: 'A sculptural double-wicked arch that casts twin pools of warm light across dining or coffee tables.',
+        shape: 'Architectural arch',
+        colour: 'Warm ivory & blush',
+        detail: 'Dual cotton wicks'
+      },
+      {
+        id: 'lilac-cloud-cube',
+        name: 'Lilac Cloud Cube',
+        price: 2200,
+        category: 'sculptural',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCtwctsmC-im09QkUO2_nAS0Rv8XybHfmV3oFp-uOmHutWgq8_RDVFdKouhoxABVtC7LJy_tul8g-wVf-BdLn1vS2nCa6K_yZPGYFonxdjCyHrJK1EcUYjuZZdjkGKo86LfmIULJdv8eDZPPEiazGonmMHi3XYcJaztwz2I5KXU2k-Hg_t6EYIh1xuI6OIN06NFa8o1kChG42IVY7OCIAjzh951Pe9r7TBjuC16z2X3Vg0FZIOju8gCMdI',
+        note: 'Whipped jasmine & soft musk.',
+        story: 'Playful cloud-bubble geometry in dreamy lilac, designed as a modern accent that scents gently.',
+        shape: 'Bubble cube',
+        colour: 'Dreamy lilac',
+        detail: '27 sculpted spheres'
+      },
+      {
+        id: 'plum-teddy',
+        name: 'Plum Teddy',
+        price: 2200,
+        category: 'sculptural',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDoZKvi0cw1vPNKzjJsc6WdGukqp63vVu6j2_51W_kC1F7TFtoUp1fZhToMLJEbkmHSLhZeTLifdqq99QhosiEQbMIzoeY-zdENYoB-g-SsU_RmYSZ7qFqF4U83WSC7AV3fvVxtNys6OY4dizE5-VcNbNpNFzL3swGu0mKHZXMBsky9iU02X3NdyGfMz2zIGBi8LrurZk8O5ajwbyI_Nkc4Oh9U-NmMoq5mM0pyrFj1cLf76-k',
+        note: 'Velvet plum & sugared fig.',
+        story: 'A petite plum-tinted teddy with rosy ears, poured for gifting or adding charm to your desk.',
+        shape: 'Petite bear',
+        colour: 'Muted plum & rose',
+        detail: 'Contrast blush ears'
+      },
+      {
+        id: 'twilight-pillar',
+        name: 'Twilight Pillar',
+        price: 2500,
+        category: 'sculptural',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAb9k3yrtCR2F2PqFD9SJlXxw0wqyLDO8DsNBvzKmYk5PTukBdS-xMalXKGBvyri_OwqGGnhBI45zsSXxGlhxSRhZYlXA35aMowLnP-5XeSytQOjfsvzmAqEdZKDqD64q9VKWcfRb4pdN7Q-H1Rnq9Xt95sq6-HflaFi9xy8-XAR6qHqRR_qrJhaams4PZCGpAPKfe4ka6oxCTJBzvoPUlyq7Xh5TLlUbLGBW7xAcIR3O3JL9HTsxB4cQ',
+        note: 'Fluted cedarwood & evening iris.',
+        story: 'Tall architectural flutes catch the candlelight as it burns, creating a serene evening centrepiece.',
+        shape: 'Fluted pillar',
+        colour: 'Twilight violet',
+        detail: 'Ribbed column mould'
+      },
+      {
+        id: 'ruby-carousel',
+        name: 'Ruby Carousel',
+        price: 5000,
+        category: 'carousel',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBzWZnJ3lSN5agzvUCzsF9gH4xQ714qrYJnSJiYezS98PmwFQh97ACFHa3r6eLyMTFfw6PW0VlJcEG9qP-JN_DeT8htL6k9Qye1LGeTMDcwYEf_-5qpw6aqRrhTU0YOOW8VLvKmk6sN0ybi4yF-_xuEYQ1UpLntWJcAnP8Lad0X_w_c4WrG8nyEDeLu8v7fuPoMMApAZLgEcJklicf2mqHCAq1HCkcerFGYtSUiE9FnILOoBvdX-omS',
+        note: 'Spiced rose & warm amber resin.',
+        story: 'A collector keepsake jar adorned with ruby-toned carousel horses and a sculpted scalloped lid.',
+        shape: 'Lidded carousel jar',
+        colour: 'Porcelain & ruby',
+        detail: 'Reusable keepsake vessel'
+      },
+      {
+        id: 'golden-mint-carousel',
+        name: 'Golden Mint Carousel',
+        price: 5000,
+        category: 'carousel',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAqVDQRiFfR_PIuJFfObLdKwzxiA6hP5Ng_OWJRX4VdWQrgOCSGrzWVTJSrxEzkRrSXmkRAZEq-1PuXOq7ULPuriOd2MPCwaNXrBg0KVGq7xiwo_0TY_GY4e_Gwyr6eeHLEXU8UvfNBV20BH0oO1DxldXnH_dVxuYbShpr2-R3uZstGECwQgjW6v30Nw1M2O-mCSRlKL-D-w_WpIUCSb9qeXnMVLnzi82gr49C5Q8fG6YEWXqZUyrr0R3lcNOWs',
+        note: 'Crisp garden mint & honeyed tea.',
+        story: 'Hand-detailed mint carousel horses framed in soft gold trim—our signature heirloom gift piece.',
+        shape: 'Lidded carousel jar',
+        colour: 'Mint & antique gold',
+        detail: 'Reusable keepsake vessel'
+      }
+    ];
+
+    let cart = {};
+    let activeFilter = 'all';
+    let isHeroLit = false;
+
+    function formatPKR(amount) {
+      return 'Rs ' + Number(amount).toLocaleString('en-US');
+    }
+
+    function toggleHeroCandle() {
+      isHeroLit = !isHeroLit;
+      const img = document.getElementById('hero-candles-img');
+      const glow = document.getElementById('hero-glow-overlay');
+      const lbl1 = document.getElementById('hero-light-label');
+
+      if (isHeroLit) {
+        img.classList.remove('brightness-50', 'saturate-75');
+        img.classList.add('brightness-100', 'saturate-100');
+        glow.classList.remove('opacity-0');
+        glow.classList.add('opacity-100');
+        lbl1.textContent = 'Dim the light';
+      } else {
+        img.classList.remove('brightness-100', 'saturate-100');
+        img.classList.add('brightness-50', 'saturate-75');
+        glow.classList.remove('opacity-100');
+        glow.classList.add('opacity-0');
+        lbl1.textContent = 'Light the candle';
+      }
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById('product-grid');
+      grid.innerHTML = PRODUCTS.map(p => `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="group flex flex-col justify-between rounded-lg bg-surface-card p-gutter-md text-on-surface-card shadow-sm border border-outline-soft/60 h-full"
+        >
+          <div>
+            <div class="overflow-hidden rounded-md mb-gutter-md bg-surface">
+              <img
+                src="${p.image}"
+                alt="${p.name} handcrafted candle"
+                class="w-full aspect-[4/5] object-cover transition-transform duration-surface-enter group-hover:scale-105"
+              />
+            </div>
+            <header class="mb-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-card">${p.name}</h3>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-gold tabular-nums shrink-0">${formatPKR(p.price)}</span>
+              </div>
+            </header>
+          </div>
+          <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm">
+            <button
+              type="button"
+              onclick="openStoryModal('${p.id}')"
+              class="rounded-full bg-primary-soft border border-outline-soft px-gutter-sm py-gutter-xs text-on-primary-soft hover:bg-outline-soft/40 transition-colors duration-state-change"
+            >
+              <span data-design-text-token="label-md" class="font-label text-label-md">Its story</span>
+            </button>
+            <button
+              type="button"
+              onclick="addToBag('${p.id}', this)"
+              class="rounded-full bg-plum px-gutter-sm py-gutter-xs text-on-primary hover:bg-plum/90 transition-colors duration-state-change"
+            >
+              <span data-design-text-token="label-md" class="font-label text-label-md">Add to bag</span>
+            </button>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    function arcOrbToBag(sourceEl) {
+      const bagBtn = document.getElementById('floating-bag-btn');
+      if (!sourceEl || !bagBtn) return;
+      const start = sourceEl.getBoundingClientRect();
+      const end = bagBtn.getBoundingClientRect();
+
+      const orb = document.createElement('div');
+      orb.className = 'fixed z-50 w-4 h-4 rounded-full bg-flame shadow-lg pointer-events-none';
+      orb.style.left = (start.left + start.width / 2 - 8) + 'px';
+      orb.style.top = (start.top + start.height / 2 - 8) + 'px';
+      document.body.appendChild(orb);
+
+      const dx = (end.left + end.width / 2) - (start.left + start.width / 2);
+      const dy = (end.top + end.height / 2) - (start.top + start.height / 2);
+
+      orb.animate([
+        { transform: 'translate(0, 0) scale(1)', opacity: 1 },
+        { transform: `translate(${dx * 0.5}px, ${Math.min(dy * 0.5, -60)}px) scale(1.25)`, opacity: 0.95 },
+        { transform: `translate(${dx}px, ${dy}px) scale(0.4)`, opacity: 0.2 }
+      ], { duration: 550, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)' }).onfinish = () => orb.remove();
+    }
+
+    function addToBag(productId, sourceEl) {
+      cart[productId] = (cart[productId] || 0) + 1;
+      updateBagCounts();
+      if (sourceEl) arcOrbToBag(sourceEl);
+    }
+
+    function updateBagCounts() {
+      const totalItems = Object.values(cart).reduce((a, b) => a + b, 0);
+      document.getElementById('floating-bag-count').textContent = totalItems;
+    }
+
+    function openStoryModal(productId) {
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (!p) return;
+      document.getElementById('story-img').src = p.image;
+      document.getElementById('story-img').alt = p.name;
+      document.getElementById('story-name').textContent = p.name;
+      document.getElementById('story-price').textContent = formatPKR(p.price);
+      document.getElementById('story-text').textContent = p.story;
+      document.getElementById('story-shape').textContent = p.shape;
+      document.getElementById('story-colour').textContent = p.colour;
+      document.getElementById('story-detail').textContent = p.detail;
+      document.getElementById('story-add-btn').onclick = function () {
+        addToBag(p.id, this);
+        closeStoryModal();
+      };
+      document.getElementById('story-dialog').showModal();
+    }
+
+    function closeStoryModal() {
+      document.getElementById('story-dialog').close();
+    }
+
+    function renderBagItems() {
+      const container = document.getElementById('bag-items-container');
+      const empty = document.getElementById('bag-empty-state');
+      const checkout = document.getElementById('bag-checkout-fields');
+      const entries = Object.entries(cart).filter(([, q]) => q > 0);
+
+      if (entries.length === 0) {
+        container.innerHTML = '';
+        empty.hidden = false;
+        checkout.hidden = true;
+        return;
+      }
+
+      empty.hidden = true;
+      checkout.hidden = false;
+
+      let total = 0;
+      container.innerHTML = entries.map(([id, qty]) => {
+        const p = PRODUCTS.find(x => x.id === id);
+        if (!p) return '';
+        total += p.price * qty;
+        return `
+          <div class="flex items-center justify-between gap-gutter-md rounded-lg bg-surface-card border border-outline-soft p-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="${p.image}" alt="${p.name}" class="w-12 h-14 rounded-sm object-cover" />
+              <div>
+                <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">${p.name}</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-gold tabular-nums">${formatPKR(p.price)}</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="changeQty('${id}', -1)" class="w-8 h-8 rounded-full bg-surface-blush text-on-surface-blush flex items-center justify-center">-</button>
+              <span data-design-text-token="label-md" class="font-label text-label-md w-6 text-center tabular-nums">${qty}</span>
+              <button type="button" onclick="changeQty('${id}', 1)" class="w-8 h-8 rounded-full bg-surface-blush text-on-surface-blush flex items-center justify-center">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('bag-total').textContent = formatPKR(total);
+    }
+
+    function changeQty(id, delta) {
+      cart[id] = Math.max(0, (cart[id] || 0) + delta);
+      if (cart[id] === 0) delete cart[id];
+      updateBagCounts();
+      renderBagItems();
+    }
+
+    function openBagModal() {
+      document.getElementById('bag-step-form').hidden = false;
+      document.getElementById('bag-step-slip').hidden = true;
+      renderBagItems();
+      document.getElementById('bag-dialog').showModal();
+    }
+
+    function closeBagModal() {
+      document.getElementById('bag-dialog').close();
+    }
+
+    function backToBag() {
+      document.getElementById('bag-step-form').hidden = false;
+      document.getElementById('bag-step-slip').hidden = true;
+    }
+
+    function generateOrderSlip() {
+      const entries = Object.entries(cart).filter(([, q]) => q > 0);
+      if (entries.length === 0) return;
+
+      const name = document.getElementById('order-name').value.trim() || 'Guest';
+      const address = document.getElementById('order-address').value.trim() || 'Address to be confirmed on WhatsApp';
+      const payment = document.querySelector('input[name="payment-method"]:checked')?.value || 'JazzCash';
+
+      let total = 0;
+      const lines = [];
+      document.getElementById('slip-items-list').innerHTML = entries.map(([id, qty]) => {
+        const p = PRODUCTS.find(x => x.id === id);
+        total += p.price * qty;
+        lines.push(`${qty}x ${p.name} (${formatPKR(p.price * qty)})`);
+        return `
+          <div class="flex items-center justify-between gap-gutter-sm rounded-md bg-surface-card border border-outline-soft p-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="${p.image}" alt="${p.name}" class="w-12 h-14 rounded-sm object-cover" />
+              <div>
+                <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface">${p.name}</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-ink tabular-nums">Qty ${qty}</p>
+              </div>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-gold tabular-nums">${formatPKR(p.price * qty)}</span>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('slip-total').textContent = formatPKR(total);
+      document.getElementById('slip-customer').textContent = `${name} — ${address}`;
+      document.getElementById('slip-payment').textContent = `Payment: ${payment}`;
+
+      const msg = encodeURIComponent(`Assalam-o-Alaikum The Velvet Flame by ain!\nOrder:\n${lines.join('\n')}\nTotal: ${formatPKR(total)}\nName: ${name}\nAddress: ${address}\nPayment: ${payment}`);
+      document.getElementById('whatsapp-share-link').href = `https://wa.me/923285025047?text=${msg}`;
+
+      document.getElementById('bag-step-form').hidden = true;
+      document.getElementById('bag-step-slip').hidden = false;
+    }
+
+    function openReviewModal() {
+      document.getElementById('review-dialog').showModal();
+    }
+
+    function closeReviewModal() {
+      document.getElementById('review-dialog').close();
+    }
+
+    function submitReview() {
+      const author = document.getElementById('review-author').value.trim();
+      const text = document.getElementById('review-text').value.trim();
+      if (!text) return;
+      const list = document.getElementById('submitted-reviews-list');
+      list.hidden = false;
+      document.getElementById('review-empty-copy').hidden = true;
+      const item = document.createElement('div');
+      item.className = 'rounded-md bg-surface-blush p-gutter-md';
+      item.innerHTML = `<p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-blush">"${text}"</p><p data-design-text-token="label-sm" class="font-label text-label-sm text-plum mt-gutter-xs">— ${author || 'A candle lover'}</p>`;
+      list.appendChild(item);
+      document.getElementById('review-author').value = '';
+      document.getElementById('review-text').value = '';
+      closeReviewModal();
+    }
+
+    renderProducts();
+  </script>
+
+
+</body></html>
